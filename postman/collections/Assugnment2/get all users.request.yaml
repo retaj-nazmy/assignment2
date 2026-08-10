@@ -1,0 +1,4 @@
+$kind: http-request
+url: localhost:3000/user
+method: GET
+order: 4466074946451781

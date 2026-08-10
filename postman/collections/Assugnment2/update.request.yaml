@@ -1,0 +1,7 @@
+$kind: http-request
+url: localhost:3000/user/2
+method: PATCH
+body:
+  type: json
+  content: "{\r\n    \"age\" : 25\r\n}"
+order: 2653117340800547

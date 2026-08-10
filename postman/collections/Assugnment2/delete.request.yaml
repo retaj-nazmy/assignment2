@@ -1,0 +1,4 @@
+$kind: http-request
+url: localhost:3000/user/70
+method: DELETE
+order: 4448897364632005
